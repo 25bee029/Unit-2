@@ -1,0 +1,24 @@
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      char name1[100];
+      char name2[100];
+      int a;
+      printf("enter the string:");
+      gets(name1);
+      name2==strrev(name1);
+      printf("reversed string= %s\n",strrev(name1));
+      a=strcmp(name1,name2);
+      printf("result:");
+      if(a==0) {
+      printf("string is a palindrom string");
+      }else if(a<0){
+      printf("string is not a palindrom string");
+      }else if(a>0){
+      printf("string is not a palindrom string");  }
+      getch();
+}

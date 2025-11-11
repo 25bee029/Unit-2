@@ -1,0 +1,16 @@
+#include<conio.h>
+#include<stdio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      char name[10];
+      printf("enter the string:");
+      gets(name);
+      int a=strlen(name);
+      printf("string length:");
+      printf("%d",a);
+      getch();
+}
+

@@ -1,0 +1,24 @@
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      char m[2][2];     char single[10];
+      int a,b;
+      printf("enter the elment of string:");
+      for(a=0;a<2;a++) {
+	 for(b=0;b<2;b++) {
+	    scanf("%d",&m[a][b]);
+	    }
+      }
+      printf("matrix is:\n");
+      for(a=0;a<2;a++) {
+	 for(b=0;b<2;b++) {
+	    printf("%d  ",m[a][b]);
+	 }
+	    printf("\n");
+      }
+      getch();
+}

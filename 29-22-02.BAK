@@ -1,0 +1,16 @@
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      char name[10];
+      printf("enter the string:");
+      gets(name);
+      strupr(name);
+      printf("string in upper case:");
+      printf("%s",strupr(name));
+      getch();
+}
+

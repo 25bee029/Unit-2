@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      int m[5];   int n[5];
+      int a,b,sum;
+      printf("enter the elment of first array:");
+      for(a=0;a<5;a++) {
+      scanf("%d",&m[a]);
+      }
+      printf("enter the element of second array:");
+      for(b=0;b<5;b++) {
+      scanf("%d",&m[b]);
+      }
+      printf("sum of array element:");
+      for(a=0;a<5;a++) {
+	 for(b=0;b<5;b++) {
+	  sum=sum+m[a]+n[b];
+	 }
+      }
+      printf("%d",sum);
+      getch();
+}

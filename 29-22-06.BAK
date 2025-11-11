@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+void main()
+
+{
+      clrscr();
+      char name[100];
+      printf("enter the first string:");
+      gets(name);
+      printf("%s",strrev(name));
+      getch();
+}
